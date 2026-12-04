@@ -1,0 +1,4 @@
+interface:
+  display_name: "React Playwright GWT Tester"
+  short_description: "Create and verify GWT-based React UI tests"
+  default_prompt: "Use $react-playwright-gwt-tester to test this React user flow with Playwright."
