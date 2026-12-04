@@ -11,7 +11,7 @@ If Playwright Test is absent, determine whether adding it is necessary and safe.
 - Prefer `getByRole`, `getByLabel`, and other user-facing locators. Use test IDs only when semantic selectors are unsuitable and the app already exposes a stable test hook.
 - Use web-first assertions (`toBeVisible`, `toHaveText`, etc.) and locator/action auto-waiting. Avoid arbitrary sleeps and implementation-coupled selectors.
 - Isolate tests; avoid shared mutable state and order dependence. Use deterministic fixtures/data and safe cleanup when supported.
-- Keep secrets out of source, logs, traces, screenshots, and reports. Obtain credentials only from approved environment/fixture mechanisms; never print their values.
+- Use approved environment variables or fixtures to supply credentials at runtime. Refer to configuration names in setup requests and keep their values out of the conversation. Capture only evidence that can be stored without exposing secrets.
 - Prefer the existing `webServer`, baseURL, project, reporter, and fixture configuration. Do not overwrite config wholesale.
 
 ## Execution

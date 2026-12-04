@@ -10,7 +10,7 @@ Use when the user asks for review, recommendations, planning, or analysis withou
 
 ## Collaborative
 
-Use when explicitly requested or when a consequential ambiguity blocks safe/correct action. Ask a focused question for conflicting/uncertain expected behavior, missing authorized credentials/environment, risky data mutation, or application-source changes. Do not ask about routine choices inferable from repo conventions. Continue independent non-mutating discovery while awaiting an answer, then resume the prior mode.
+Use when explicitly requested or when a consequential ambiguity blocks safe/correct action. Ask a focused question for conflicting or uncertain expected behavior, missing environment setup, risky data mutation, or application-source changes. Do not ask about routine choices inferable from repo conventions. For missing authentication setup, ask the user to configure the approved mechanism outside chat and confirm when ready. Never request a secret value. Mark affected tests Blocked until setup is available. Continue independent non-mutating discovery while awaiting an answer, then resume the prior mode when the blocker is resolved.
 
 ## Scope and authorization
 
